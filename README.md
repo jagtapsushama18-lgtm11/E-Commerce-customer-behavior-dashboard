@@ -10,3 +10,6 @@ This project analyzes customer behavior using Python.
 ## Features
 - Customer analysis
 - Data insights
+## How to View Dashboard
+Download the .pbix file and open in Power BI Desktop.
+
